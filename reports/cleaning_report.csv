@@ -1,0 +1,7 @@
+langkah,jumlah_baris
+Baris awal pergerakan_stok,28223
+Dibuang: jenis = 'masuk' (bukan penjualan),1577
+Dibuang: jumlah <= 0,100
+Dibuang: jumlah > 30 (outlier),87
+Dibuang: barang kategori jasa (Jasa Bubut),3024
+Baris penjualan fisik valid,23435

@@ -1,0 +1,85 @@
+{
+  "regression_model": "Grad. Boosting Poisson B (besar)",
+  "classification_model": "Grad. Boosting (kecil)",
+  "target_regression": "jumlah unit terjual per barang pada minggu target",
+  "target_classification": "laris = permintaan minggu target >= 4 unit",
+  "laris_threshold": 4,
+  "sigma_resid_weekly": 2.3641969634300755,
+  "z_service_level": 1.2816,
+  "kategori_list": [
+    "Aki",
+    "Ban",
+    "Cvt",
+    "Filter",
+    "Kelistrikan",
+    "Mesin",
+    "Oli",
+    "Rem",
+    "Seal & Paking",
+    "Spare Part Umum",
+    "Suspensi"
+  ],
+  "periods": {
+    "train": [
+      "2024-02-26",
+      "2025-06-23"
+    ],
+    "val": [
+      "2025-06-30",
+      "2025-09-22"
+    ],
+    "test": [
+      "2025-09-29",
+      "2025-12-22"
+    ]
+  },
+  "n_rows": {
+    "train": 13090,
+    "val": 2431,
+    "test": 2431
+  },
+  "n_items": 187,
+  "global_mean_weekly_demand": 2.3980057932263814,
+  "final_test_metrics_regression": {
+    "MAE": 1.8576236773953452,
+    "RMSE": 2.3276059045239137,
+    "R2": -0.005269526479086739
+  },
+  "final_test_metrics_classification": {
+    "Accuracy": 0.4146441793500617,
+    "Precision": 0.282108805384184,
+    "Recall": 0.7786377708978328,
+    "F1": 0.4141622066694113,
+    "ROC-AUC": 0.5281673040733321,
+    "PR-AUC": 0.2828105838316425
+  },
+  "note": "Model produksi di-refit pada seluruh data; metrik test di atas dari model yang di-fit train+val.",
+  "created_at": "2026-11-22T12:40:26+00:00",
+  "sklearn_version": "1.9.1",
+  "python_version": "3.13.18",
+  "window_weeks": 8,
+  "features": [
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_4",
+    "lag_5",
+    "lag_6",
+    "lag_7",
+    "lag_8",
+    "roll_mean_4",
+    "roll_mean_8",
+    "roll_std_8",
+    "nonzero_share_8",
+    "weeks_since_last_sale",
+    "trend_4v4",
+    "hist_mean",
+    "harga_beli",
+    "harga_jual",
+    "margin_pct",
+    "stok_minimum",
+    "week_of_year",
+    "month",
+    "kategori"
+  ]
+}
